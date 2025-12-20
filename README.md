@@ -1,6 +1,5 @@
 *C Programming – Conceptual Codes Repository*
-This repository contains conceptual C programming examples covering fundamentals, compilation flow, pointers, structures, and more.
-It is designed for learners who want to understand core C concepts through practical implementations.
+This repository contains conceptual C programming examples covering fundamentals, compilation flow, pointers, structures, and more through practical implementations.
 
 Repository Contents
  
